@@ -36,4 +36,4 @@ npm run dev
   - `assets/` – Static assets (images, icons, etc.)
   - `styles/` – Global styles
 
-
+[Live Demo](https://weather-application-ug7c.vercel.app/)
